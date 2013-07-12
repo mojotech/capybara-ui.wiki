@@ -5,8 +5,7 @@ Organize your features to reflect your application's organization.
   * Factories
   * Models 
   * Widgets
-* Put shared code one directory level above the modules that use it.
-
+ 
 Say you have the following organization:
 
     app/
@@ -31,3 +30,9 @@ then consider the following feature organization:
         factories/
         models/
         widgets/
+
+## Shared code
+
+Put shared code one directory level above the modules that use it. 
+
+Tag scenarios (or features) that use shared steps with tags that are similar to the names of the files that contain the shared steps. For example, you would tag scenarios that use shared steps from a file called `account_locking_steps.rb` with `@account-locking`. This makes it easier to understand which scenarios use the shared steps, and at the same time, provides a neat way to categorize your scenarios.
