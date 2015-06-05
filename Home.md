@@ -126,7 +126,9 @@ end
 That's a quick tour of the basic Dill features, but there's a lot more! Stay tuned for more in depth documentation of the following:
 
 Dill Gotchas - the most common, unexpected Dill errors and solutions
+
 Addressing irregular test failures with Dill
+
 Dill Elements
   - widgets
   - lists
