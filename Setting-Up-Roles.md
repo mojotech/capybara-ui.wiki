@@ -10,7 +10,7 @@ Given a role file in `features/support/roles/` called `admin_user.rb` that looks
   end
 ```
 
-In your `features/support` file, add a file called roles.rb and define your admin user role.
+In your `features/support` file, add a file called `roles.rb` and define your admin user role.
 
 ```ruby
 module Roles
