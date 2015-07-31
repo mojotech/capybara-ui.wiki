@@ -3,14 +3,14 @@ If something's missing, please add. If something's wrong, please fix. Thanks!
 ```text
 WIDGETS
 class
-widget :todo_item, '.todo-item'
+  widget :todo_item, '.todo-item'
 
 xpath
-widget :todo_item, [:xpath, '(//*[@class="todo_item"])[1]']
+  widget :todo_item, [:xpath, '(//*[@class="todo_item"])[1]']
 
 with proc
-widget :link_to, -> (path) { ["a[href='#{path}']"] }
-widget :error, -> (text) { ['.alert-danger', text: text] }
+  widget :link_to, -> (path) { ["a[href='#{path}']"] }
+  widget :error, -> (text) { ['.alert-danger', text: text] }
 
 
 FORMS
