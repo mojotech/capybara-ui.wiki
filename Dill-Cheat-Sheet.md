@@ -1,23 +1,23 @@
 ```ruby
 # widget declarations
-/ class
+## class
 widget :todo_item, '.todo-item'
-/ xpath
+## xpath
 widget :todo_item, [:xpath, '(//*[@class="todo_item"])[1]']
-/ with proc
+## with proc
 widget :link_to, -> (path) { ["a[href='#{path}']"] }
 widget :error, -> (text) { ['.alert-danger', text: text] }
 
 
 # forms
-/ submission
+## submission
 submit :form_widget, changes
 submit :form_widget, field1: 'Value1', field2: 'Value2'
 
 widget(:form_widget).submit_with(changes)
 widget(:form_widget).submit_with(field1: 'Value1', field2: 'Value2')
 
-/ declarations
+## declarations
 form :form_with_everything, '.form-with-everything' do
   text_field :text_widget, 'text_field_name'
   select :select_widget, 'select_field_name'
