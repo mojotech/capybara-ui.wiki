@@ -1,4 +1,3 @@
-# Gotchas in Dill
 A brief tour of some of the more common mistakes one might make in Dill.
 
 ## StaleElementReferenceError
