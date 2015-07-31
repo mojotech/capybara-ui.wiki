@@ -85,6 +85,6 @@ actions
   set :form_widget, changes_as_key_value_pairs
 
 
-RSpec methods
+RSPEC METHODS
 expect(role).to see :widget_name, '.widget-class'
 ```
