@@ -1,5 +1,5 @@
 ```ruby
-**widget declarations**
+# widget declarations
 / class
 widget :todo_item, '.todo-item'
 / xpath
@@ -9,7 +9,7 @@ widget :link_to, -> (path) { ["a[href='#{path}']"] }
 widget :error, -> (text) { ['.alert-danger', text: text] }
 
 
-**forms**
+# forms
 / submission
 submit :form_widget, changes
 submit :form_widget, field1: 'Value1', field2: 'Value2'
