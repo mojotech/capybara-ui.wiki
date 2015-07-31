@@ -31,7 +31,7 @@ end
 ```
 
 
-## Role Methods are for Business Logic
+## Role Methods Are for Business Logic
 See [setting up roles](https://github.com/mojotech/dill/wiki/Setting-Up-Roles) for more info.
 
 Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works.
