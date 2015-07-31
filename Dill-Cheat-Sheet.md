@@ -22,6 +22,7 @@ widget(:form_widget).submit_with(field1: 'Value1', field2: 'Value2')
 ## declarations
 form :form_with_everything, '.form-with-everything' do
   text_field :text_widget, 'text_field_name'
+  text_field :text_widget, ['.text-field-class'],
   select :select_widget, 'select_field_name'
   check_box :check_box_widget, 'check_box_field_name'
   widget :generic_field, '.generic-field-class'
