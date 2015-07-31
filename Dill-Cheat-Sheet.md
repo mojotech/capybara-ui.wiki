@@ -86,6 +86,5 @@ actions
 
 
 RSpec methods
-
 expect(role).to see :widget_name, '.widget-class'
 ```
