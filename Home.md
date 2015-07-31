@@ -1,1 +1,1 @@
-Welcome to the Dill wiki! Currently in development, but there's already some useful stuff in here. Check out Dill Best Practices if you're just browsing.
+Welcome to the Dill wiki! Currently in development, but there's already some useful stuff in here. Check out [Dill Best Practices](https://github.com/mojotech/dill/wiki/Dill-Best-Practices) if you're just browsing.
