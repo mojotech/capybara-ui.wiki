@@ -1,12 +1,5 @@
 Some lesser known and lesser needed Dill techniques.
 
-## Convert a Capybara node into a Dill list item.
-
-```ruby
-  node = Capybara.locate(:css, '#name')
-  name_item = item_for(node)
-```
-
 ## Custom Dill 'See' methods
 Without any definition, `see` automatically works in RSpec with any widget, and checks for the presence of that widget on the page, allowing you to define a widget and check its presence as simply as this.
 
@@ -38,4 +31,11 @@ If you want to define a more complex see method, define a method in your role th
 
   # in your test
   expect(role).to see :my_custom_data, data
+```
+
+## Convert a Capybara node into a Dill list item.
+
+```ruby
+  node = Capybara.locate(:css, '#name')
+  name_item = item_for(node)
 ```
