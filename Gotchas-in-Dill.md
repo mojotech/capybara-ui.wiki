@@ -19,3 +19,20 @@ old_item = role.update_and_complete('Buy Milk', 'Buy Whole Milk')
 
 expect(old_item.name).not_to eq('Buy Milk')
 ```
+
+Instead, always call the widget. This also encourages you to make skinnier widgets.
+
+```ruby
+# in your role
+def update_and_complete(current_name, new_name)
+  submit :edit_todo_item, current_name, name: new_name
+  click :complete_item, new_name
+  click :clear_completed_items
+end
+
+# in your test
+role.update_and_complete('Buy Milk', 'Buy Whole Milk')
+
+expect(role).to see :todo_item, 'Buy Whole Milk'
+expect(role).not_to see :todo_item, 'Buy Milk'
+```
