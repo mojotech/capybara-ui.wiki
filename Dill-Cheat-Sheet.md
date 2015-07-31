@@ -1,6 +1,6 @@
 If something's missing, please add. If something's wrong, please fix. Thanks!
 
-```ruby
+```text
 WIDGETS
 ## class
 widget :todo_item, '.todo-item'
