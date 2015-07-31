@@ -1,0 +1,41 @@
+#Dill Best Practices
+Suggestions for success and happiness in the Dill world.
+
+## Keep Widgets Skinny
+Widgets can grow fat with custom methods and sub widgets, which can lead to more complex code. For example:
+
+```ruby
+# an overly complex widget
+list :todo_items, '.todo-items', do
+  widget :todo_item, '.todo-item'
+
+  def find_item(text)
+    root.items.detect { |item| item.text == text }
+  end
+end
+
+def select_item(text)
+  widget(:todo_items).find_item(text).click
+end
+```
+
+This example has an additional drawback, in that if you are adding items to the list via javascript, your `find_item` method will not wait for the new item to appear. We can improve this by focusing instead on the list items, resulting in less code and a widget that waits to find any asynchronously added list items.
+
+```ruby
+widget :todo_item, -> (text) ['.todo-item', text: text]
+
+def select_item(text)
+  click :todo_item, text
+end
+```
+
+
+## Role Methods are for Business Logic
+See [setting up roles](https://github.com/mojotech/dill/wiki/Setting-Up-Roles) for more info.
+
+Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works.
+
+```ruby
+# rspec example
+
+```
