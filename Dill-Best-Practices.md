@@ -37,5 +37,14 @@ Role methods allow you to define clear steps your role may take, and act as a fo
 
 ```ruby
 # rspec example
+feature 'when a user creates a new todo item' do
+  let(:user) { roles.user }
 
+  scenario 'with valid information, the item appears in the list' do
+    user.view_new_item_page
+    user.create_item('Buy Milk')
+    
+    expect(user).to see :todo_item, 'Buy Milk'
+  end
+end
 ```
