@@ -1,3 +1,4 @@
+```ruby
 **widget declarations**
 / class
 widget :todo_item, '.todo-item'
@@ -25,4 +26,4 @@ form :form_with_everything, '.form-with-everything' do
   # currently no support for radio buttons
 end
 
-
+```
