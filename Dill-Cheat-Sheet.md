@@ -84,4 +84,8 @@ actions
   submit :form_widget, changes_as_key_value_pairs
   set :form_widget, changes_as_key_value_pairs
 
+
+RSpec methods
+
+expect(role).to see :widget_name, '.widget-class'
 ```
