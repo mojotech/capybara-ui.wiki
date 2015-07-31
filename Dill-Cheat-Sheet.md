@@ -49,5 +49,39 @@ field set without submission
   widget(:form_widget).set params
 
 current values
-  widget(:form_example).text_widget
+  widget(:form).widget_name
+
+
+TABLES
+default declaration
+  widget :todo_table, Dill::Table
+
+custom declaration
+  widget :todo_table, '.todo-table', Dill::Table do
+    header_row '.header-row' do
+      column 'span'
+    end
+
+    data_row '.data-row' do
+      column 'span'
+    end
+  end
+
+current values
+  widget(:list_table).rows[0]
+  widget(:list_table).columns[2]
+  widget(:list_table).columns['Header Col Name']
+
+
+DSL Macros
+elements
+  widget :widget_name
+  list :list_name
+  form :form_name
+
+actions
+  click :widget_name, '.widget-class'
+  submit :form_widget, changes_as_key_value_pairs
+  set :form_widget, changes_as_key_value_pairs
+
 ```
