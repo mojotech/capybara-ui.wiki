@@ -17,9 +17,13 @@ FORMS
 form :example_form, '.form-example' do
   text_field :text_widget, 'text_field_name'
   text_field :text_widget, ['.text-field-class']
+
   select :select_widget, 'select_field_name'
+
   check_box :check_box_widget, 'check_box_field_name'
+
   widget :generic_field, '.generic-field-class'
+
   # currently no support for radio buttons
 end
 
