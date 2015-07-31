@@ -1,4 +1,4 @@
-If something's missing, please add. If something's wrong, please fix. Thanks!
+Different ways to accomplish basic Dill tasks. If something's missing, please add. If something's wrong, please fix. Thanks!
 
 ```text
 WIDGETS
@@ -26,9 +26,12 @@ end
 submission
   submit :form_widget, changes
   submit :form_widget, field1: 'Value1', field2: 'Value2'
-
   widget(:form_widget).submit_with(changes)
   widget(:form_widget).submit_with(field1: 'Value1', field2: 'Value2')
+
+field set without submission
+  set :form_widget, params
+  widget(:form_widget).set params
 
 current values
   widget(:form_example).text_widget
