@@ -2,16 +2,24 @@ Different ways to accomplish basic Dill tasks. If something's missing, please ad
 
 ```text
 WIDGETS
-class
+by class
   widget :todo_item, '.todo-item'
 
-xpath
+by xpath
   widget :todo_item, [:xpath, '(//*[@class="todo_item"])[1]']
 
 with proc
   widget :link_to, -> (path) { ["a[href='#{path}']"] }
   widget :error, -> (text) { ['.alert-danger', text: text] }
 
+by root
+  class TodoItem < Dill::Widget
+    root '.todo-item'
+  end
+
+  class TodoItem < Dill::Widget
+    root :xpath, '//some/node'
+  end
 
 FORMS
 form :example_form, '.form-example' do
