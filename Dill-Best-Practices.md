@@ -19,7 +19,7 @@ def select_item(text)
 end
 ```
 
-This example has an additional drawback, in that if you are adding items to the list via javascript, your `find_item` method will not wait for the new item to appear. We can improve this by focusing instead on the list **items**, resulting in less code and a widget that waits to find any asynchronously added list items.
+This example has an additional drawback, in that if you are adding items to the list via javascript, your `find_item` method will not wait for the new item to appear. We can improve this by focusing instead on the list *items*, resulting in less code and a widget that waits to find any asynchronously added list items.
 
 ```ruby
 # a better widget
