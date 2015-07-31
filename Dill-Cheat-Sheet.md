@@ -23,13 +23,13 @@ form :example_form, '.form-example' do
   # currently no support for radio buttons
 end
 
-/ submission
-submit :form_widget, changes
-submit :form_widget, field1: 'Value1', field2: 'Value2'
+submission
+  submit :form_widget, changes
+  submit :form_widget, field1: 'Value1', field2: 'Value2'
 
-widget(:form_widget).submit_with(changes)
-widget(:form_widget).submit_with(field1: 'Value1', field2: 'Value2')
+  widget(:form_widget).submit_with(changes)
+  widget(:form_widget).submit_with(field1: 'Value1', field2: 'Value2')
 
-/ current values
-widget(:form_example).text_widget
+current values
+  widget(:form_example).text_widget
 ```
