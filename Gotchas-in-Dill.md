@@ -21,7 +21,7 @@ expect(old_item.name).not_to eq('Buy Milk')
 # => StaleElementReferenceError
 ```
 
-Instead, always call the widget. This also encourages you to make more, and skinner, widgets.
+Instead, always call the widget. This also encourages you to make more, and skinnier, widgets.
 
 ```ruby
 # in your role
