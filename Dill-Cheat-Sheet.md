@@ -1,3 +1,5 @@
+If something's missing, please add. If something's wrong, please fix. Thanks!
+
 ```ruby
 # widget declarations
 ## class
