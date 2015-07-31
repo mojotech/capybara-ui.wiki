@@ -21,6 +21,13 @@ by root
     root :xpath, '//some/node'
   end
 
+html attributes
+  <a href="/items/1" id="todo_item" class="todo-item right-aligned">
+  widget(:todo_item).id #=> "todo_form"
+  widget(:todo_item).classes #=> ["todo-item", "right-aligned"]
+  widget(:todo_item).root['href'] #=> "/items/1"
+
+
 FORMS
 form :example_form, '.form-example' do
   text_field :text_widget, 'text_field_name'
