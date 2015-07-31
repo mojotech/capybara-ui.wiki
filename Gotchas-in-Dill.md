@@ -1,8 +1,8 @@
 # Gotchas in Dill
 A brief tour of some of the more common mistakes one might make in Dill.
 
-## StaleElementError
-Don't store Dill elements in a variable and then expect that variable to work later on.
+## StaleElementReferenceError
+Don't store Dill elements in a variable and then expect that variable to work later on. Especially on projects where there's a lot of ajax flying around.
 
 ```ruby
 # in your role
@@ -18,7 +18,7 @@ end
 old_item = role.update_and_complete('Buy Milk', 'Buy Whole Milk')
 
 expect(old_item.name).not_to eq('Buy Milk')
-# => StaleElementError
+# => StaleElementReferenceError
 ```
 
 Instead, always call the widget. This also encourages you to make more, and skinner, widgets.
