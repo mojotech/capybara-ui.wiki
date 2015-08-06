@@ -20,7 +20,7 @@ end
 
 This example has an additional drawback, in that if you are adding items to the list via javascript, your `find_item` method will not wait for the new item to appear.
 
-As a general rule, if you're implementing an element finder in Dill, reach for a Proc instead.
+> As a general rule, if you're implementing an element finder in Dill, reach for a Proc instead.
 
 We can improve this example by focusing instead on the list *items*, resulting in less code and a widget that waits to find any asynchronously added list items.
 
