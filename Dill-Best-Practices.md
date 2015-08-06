@@ -30,6 +30,11 @@ def select_item(text)
 end
 ```
 
+Our new widget also works nicely with `see` in RSpec.
+
+```ruby
+expect(roles.user).to see :todo_item, 'Buy Milk'
+```
 
 ## Role Methods Are for Business Logic
 See [setting up roles](https://github.com/mojotech/dill/wiki/Setting-Up-Roles) for more info.
