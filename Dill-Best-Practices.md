@@ -1,4 +1,3 @@
-#Dill Best Practices
 Suggestions for success and happiness in the Dill world.
 
 ## Keep Widgets Skinny
