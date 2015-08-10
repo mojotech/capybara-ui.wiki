@@ -40,7 +40,7 @@ expect(roles.user).to see :todo_item, 'Buy Milk'
 ```
 
 ## Role Methods Are for Business Logic
-See [setting up roles](https://github.com/mojotech/dill/wiki/Setting-Up-Roles) for more info.
+See [setting up Dill](https://github.com/mojotech/dill/wiki/Setting-Up-Dill) for more info.
 
 Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works.
 
