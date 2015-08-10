@@ -1,3 +1,5 @@
+## In Cucumber
+
 Given a role file in `features/support/roles/` called `admin_user.rb` that looks like this:
 
 ```ruby
