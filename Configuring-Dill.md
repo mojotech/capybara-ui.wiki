@@ -1,3 +1,5 @@
+Dill requires little configuration, but there are a couple of things you may care about configuring.
+
 ## Add rescuable errors
 
 Dill rescues all errors that subclass StandardError by default. However, some libraries have custom errors that subclass Exception. These errors will not be caught by `eventually`.
