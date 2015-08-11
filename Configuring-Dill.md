@@ -3,5 +3,5 @@
 Dill rescues all errors that subclass StandardError by default. However, some libraries have custom errors that subclass Exception. These errors will not be caught by `eventually`. To add additional errors, add the following to your configuration file:
 
 ```
-  Dill.rescuable_errors << RSpec::Expectations::ExpectationNotMetError
+  Dill::Checkpoint.rescuable_errors << RSpec::Expectations::ExpectationNotMetError
 ```
