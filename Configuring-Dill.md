@@ -17,7 +17,7 @@ require 'dill', github: 'mojotech/dill', require: false
 $ bundle update dill
 ```
 
-##### 3. Add your errors in your configuration file.
+##### 3. Add errors in the configuration file.
 
 ```ruby
 # e.g. features/support/env.rb
