@@ -2,20 +2,20 @@
 
 Dill rescues all errors that subclass StandardError by default. However, some libraries have custom errors that subclass Exception. These errors will not be caught by `eventually`. To add your custom errors, follow these steps.
 
-####Ensure your gemfile points to the correct repository
+#####Ensure your gemfile points to the correct repository
 
 ```ruby
 # gemfile
 require 'dill', github: 'mojotech/dill', require: false
 ```
 
-####Ensure you have the most recent codebase
+#####Ensure you have the most recent codebase
 
 ```
 $ bundle update dill
 ```
 
-####Add your errors in your configuration file.
+#####Add your errors in your configuration file.
 
 ```ruby
 # configuration file, e.g. features/support/env.rb
