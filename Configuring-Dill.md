@@ -9,7 +9,7 @@ Dill rescues all errors that subclass StandardError by default. However, some li
 require 'dill', github: 'mojotech/dill', require: false
 ```
 
-```
+```ruby
 # configuration file, e.g. feature/support/env.rb
 Dill::Checkpoint.rescuable_errors << RSpec::Expectations::ExpectationNotMetError
 ```
