@@ -1,6 +1,8 @@
 ## Add rescuable errors
 
-Dill rescues all errors that subclass StandardError by default. However, some libraries have custom errors that subclass Exception. These errors will not be caught by `eventually`. To add your custom errors, follow these steps.
+Dill rescues all errors that subclass StandardError by default. However, some libraries have custom errors that subclass Exception. These errors will not be caught by `eventually`.
+
+To add your custom errors, follow these steps.
 
 #####Ensure your gemfile points to the correct repository
 
