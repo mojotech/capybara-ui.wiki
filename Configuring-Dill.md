@@ -10,6 +10,6 @@ require 'dill', github: 'mojotech/dill', require: false
 ```
 
 ```ruby
-# configuration file, e.g. feature/support/env.rb
+# configuration file, e.g. features/support/env.rb
 Dill::Checkpoint.rescuable_errors << RSpec::Expectations::ExpectationNotMetError
 ```
