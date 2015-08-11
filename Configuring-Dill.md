@@ -20,6 +20,6 @@ $ bundle update dill
 ##### 3. Add your errors in your configuration file.
 
 ```ruby
-# configuration file, e.g. features/support/env.rb
+# e.g. features/support/env.rb
 Dill::Checkpoint.rescuable_errors << RSpec::Expectations::ExpectationNotMetError
 ```
