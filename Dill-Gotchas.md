@@ -50,5 +50,5 @@ end
 ```
 `eventually` only catches errors that subclass StandardError. Any error that subclasses Exception will not be caught, unless you configure Dill to specifically catch that error. See [Configuring Dill](https://github.com/mojotech/dill/wiki/Configuring-Dill) for more.
 
-Currently this includes the standard RSpec error, which is being addressed [here] (https://github.com/mojotech/dill/pull/103)
+Currently this includes the standard RSpec error, which is being addressed [here] (https://github.com/mojotech/dill/pull/103).
 
