@@ -36,3 +36,20 @@ role.update_and_complete('Buy Milk', 'Buy Whole Milk')
 expect(role).to see :todo_item, 'Buy Whole Milk'
 expect(role).not_to see :todo_item, 'Buy Milk'
 ```
+
+## 'eventually' does not work with all errors
+
+```ruby
+eventually(5) do
+  puts "called"
+  expect(1).to eq(2)
+end
+
+# => called
+# => RSpec::Expectations::ExpectationNotMetError
+
+`eventually` only catches errors that subclass StandardError. Any error that subclasses Exception will not be caught, unless you configure Dill to specifically catch that error.
+
+Currently this includes the standard RSpec error, which is being addressed [here] (https://github.com/mojotech/dill/pull/103)
+```
+
