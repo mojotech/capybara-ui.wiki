@@ -44,7 +44,7 @@ See [setting up Dill](https://github.com/mojotech/dill/wiki/Setting-Up-Dill) for
 
 Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works. They can also help you DRY up repetitive code. This technique is a remedy for the anti-pattern of calling widgets and Capybara code directly from roles in your steps.
 
-Consider this example.
+Consider this example in RSpec.
 
 ```ruby
 # Calling widgets and Capybara methods
