@@ -51,7 +51,7 @@ feature 'when a user creates a new todo item' do
   let(:user) { roles.user }
 
   scenario 'with valid information, the item appears in the list' do
-    user.visit new_items_path
+    visit new_items_path
     user.widget(:new_todo_item_form).submit_with(item_name: 'Buy Milk')
     
     expect(user.widget?(:todo_item, 'Buy Milk')).to eq(true)
