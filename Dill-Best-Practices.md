@@ -47,8 +47,6 @@ Role methods allow you to define clear steps your role may take, and act as a fo
 Consider this example in RSpec.
 
 ```ruby
-# Calling widgets and Capybara methods
-# directly from roles - try to avoid this
 feature 'when a user creates a new todo item' do
   let(:user) { roles.user }
 
