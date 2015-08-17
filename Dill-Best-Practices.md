@@ -39,27 +39,6 @@ Our new widget also works nicely with `see` in RSpec.
 expect(roles.user).to see :todo_item, 'Buy Milk'
 ```
 
-## Avoid Nested Widgets
-Nested widgets often seem like the best way to handle a problem. This is how my DOM is organized, why shouldn't my widgets be organized like this, too? By not nesting widgets, we gain a clarity in our code, even if our widget declarations start to seem a bit redundant. Additionally, Dill's waiting behavior does not engage when calling nested widgets.
-
-```ruby
-# with nested widgets - avoid this pattern if at all possible
-widget :container, -> (klass) { [".row #{klass}"] } do
-  widget :nested_element, '.nested-element'
-end
-
-# does not wait for :nested-element widget to appear
-widget(:container).click :nested-element
-```
-
-```ruby
-# eliminate the nesting
-widget :nested-element, -> (klass) { [".row #{klass}"] }
-
-# now Dill will wait for the element to appear before clicking it
-click :nested-element
-```
-
 ## Role Methods Are for Business Logic
 See [setting up Dill](https://github.com/mojotech/dill/wiki/Setting-Up-Dill) for more info.
 
