@@ -42,10 +42,30 @@ expect(roles.user).to see :todo_item, 'Buy Milk'
 ## Role Methods Are for Business Logic
 See [setting up Dill](https://github.com/mojotech/dill/wiki/Setting-Up-Dill) for more info.
 
-Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works.
+Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works. They can also help you DRY up repetitive code. This technique is a remedy for the anti-pattern of calling widgets and Capybara code directly from roles in your steps.
+
+Consider this example.
 
 ```ruby
-# rspec example
+# rspec
+# Calling widgets and Capybara methods directly from roles - try to avoid this
+
+feature 'when a user creates a new todo item' do
+  let(:user) { roles.user }
+
+  scenario 'with valid information, the item appears in the list' do
+    user.visit new_items_path
+    user.widget(:new_todo_item_form).submit_with(item_name: 'Buy Milk')
+    
+    expect(user.widget?(:todo_item, 'Buy Milk')).to eq(true)
+  end
+end
+```
+
+Now let's look at that example when we use role methods named after our business logic.
+
+```ruby
+# rspec
 feature 'when a user creates a new todo item' do
   let(:user) { roles.user }
 
