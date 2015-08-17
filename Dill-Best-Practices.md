@@ -1,7 +1,7 @@
 Suggestions for success and happiness in the Dill world.
 
 ## Keep Widgets Skinny
-Widgets can grow fat with custom methods and sub widgets, which can lead to more complex code. For example:
+Widgets can grow fat with custom methods and sub widgets, which leads to more complex code.
 
 ```ruby
 # an overly complex widget
