@@ -1,4 +1,4 @@
-Dill is a Capybara abstraction that helps to bring your test language closer to your business language.
+Dill is a Capybara abstraction that helps to bring your testing language closer to your business language.
 
 ### Before Dill
 ```ruby
