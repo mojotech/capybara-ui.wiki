@@ -12,7 +12,7 @@ Given a role file in `features/support/roles/` called `admin_user.rb` that looks
   module Roles
     class AdminUser < Dill::Role
       def speak
-        "I exist!"
+        puts "I exist!"
       end
     end
   end
