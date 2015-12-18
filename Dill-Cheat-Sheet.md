@@ -81,8 +81,12 @@ elements
 
 actions
   click :widget_name, '.widget-class'
-  submit :form_widget, changes_as_key_value_pairs
-  set :form_widget, changes_as_key_value_pairs
+  click :link_to, ['.my-link', '/home/path']
+  hover :widget_name, '.widget-class'
+  double_click :widget_name, '.widget-class'
+  right_click :widget_name, '.widget-class'
+  set :form_widget, <key-value-params>
+  submit :form_widget, <key-value-params>
 
 
 RSPEC METHODS
