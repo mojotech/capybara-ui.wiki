@@ -9,8 +9,8 @@ by xpath
   widget :todo_item, [:xpath, '(//*[@class="todo_item"])[1]']
 
 with proc
-  widget :link_to, -> (path) { ["a[href='#{path}']"] }
   widget :error, -> (text) { ['.alert-danger', text: text] }
+  widget :link_to, -> (path, selector) { ["a#{selector}[href='#{path}']"] }
 
 by root
   class TodoItem < Dill::Widget
