@@ -1,7 +1,7 @@
-A brief tour of some of the more common mistakes one might make in Dill.
+A brief tour of some of the more common mistakes one might make in Capybara-UI.
 
 ## StaleElementReferenceError
-Don't store Dill elements in a variable and then expect that variable to work later on. Especially on projects where there's a lot of ajax flying around.
+Don't store Capybara-UI elements in a variable and then expect that variable to work later on. Especially on projects where there's a lot of ajax flying around.
 
 ```ruby
 # in your role
@@ -48,5 +48,5 @@ end
 # => called
 # => Exception
 ```
-`eventually` only catches errors that subclass StandardError. Any error that subclasses Exception will not be caught, unless you configure Dill to specifically catch that error. See [Configuring Dill](https://github.com/mojotech/dill/wiki/Configuring-Dill) for more.
+`eventually` only catches errors that subclass StandardError. Any error that subclasses Exception will not be caught, unless you configure Capybara-UI to specifically catch that error.
 
