@@ -1,4 +1,4 @@
-Suggestions for success and happiness in the Dill world.
+Suggestions for success and happiness in the Capybara-UI world.
 
 ## Keep Widgets Skinny
 Widgets can grow fat with custom methods and sub widgets, which leads to more complex code.
@@ -20,7 +20,7 @@ end
 
 This example has an additional drawback, in that if you are adding items to the list via javascript, your `find_item` method will not wait for the new item to appear.
 
-> As a general rule, if you're implementing an element finder in Dill, reach for a Proc instead.
+> As a general rule, if you're implementing an element finder in Capybara-UI, reach for a Proc instead.
 
 We can improve this example by focusing instead on the list *items*, resulting in less code and a widget that waits to find any asynchronously added list items.
 
@@ -40,8 +40,6 @@ expect(roles.user).to see :todo_item, 'Buy Milk'
 ```
 
 ## Role Methods Are for Business Logic
-See [setting up Dill](https://github.com/mojotech/dill/wiki/Setting-Up-Dill) for more info about roles.
-
 Role methods allow you to define clear steps your role may take, and act as a form of documentation for how the code works. They can also help you DRY up repetitive code.
 
 Consider this example in RSpec.
