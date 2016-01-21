@@ -1,4 +1,4 @@
-Different ways to accomplish basic Dill tasks. If something's missing, please add. If something's wrong, please fix. Thanks!
+Different ways to accomplish basic Capybara-UI tasks. If something's missing, please add. If something's wrong, please fix. Thanks!
 
 ```text
 WIDGETS
