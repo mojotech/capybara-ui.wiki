@@ -13,11 +13,11 @@ with proc
   widget :link_to, -> (path, selector) { ["a#{selector}[href='#{path}']"] }
 
 by root
-  class TodoItem < Dill::Widget
+  class TodoItem < Capybara::UI::Widget
     root '.todo-item'
   end
 
-  class TodoItem < Dill::Widget
+  class TodoItem < Capybara::UI::Widget
     root :xpath, '//some/node'
   end
 
@@ -54,10 +54,10 @@ current values
 
 TABLES
 default declaration
-  widget :todo_table, Dill::Table
+  widget :todo_table, Capybara::UI::Table
 
 custom declaration
-  widget :todo_table, '.todo-table', Dill::Table do
+  widget :todo_table, '.todo-table', Capybara::UI::Table do
     header_row '.header-row' do
       column 'span'
     end
